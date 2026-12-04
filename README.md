@@ -181,15 +181,11 @@ Example error response:
 
 ## Postman Testing
 
-All API endpoints were tested using Postman.
-
 ### Successful API Request
-
-Add a screenshot of a successful request here.
+![Successful Request](success-postman.png)
 
 ### Failed API Request
-
-Add a screenshot of a validation failure here.
+![Failed Request](invalid_priority.png)
 
 ## Data Persistence
 
